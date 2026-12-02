@@ -2,6 +2,8 @@
 
 This project simulates a secure, multi-site enterprise network infrastructure using Cisco Packet Tracer. It features a robust WAN core utilizing OSPF routing, a centralized DHCP architecture using relay agents, and strict traffic isolation enforced by Extended Access Control Lists (ACLs). This topology is designed to demonstrate scalable routing, efficient IP address management, and zero-trust internal security principles.
 
+Cisco Packet Tracer version: 8.2.2.400
+
 ## Network Architecture & Topology
 
 The physical layout consists of four distinct sites connected via a redundant ring WAN topology. 
