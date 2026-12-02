@@ -56,3 +56,6 @@ To validate the infrastructure is operating as designed, perform the following t
    * Execute a ping from a Lobby PC to an Office PC. *Expected Result: Destination Host Unreachable (Blocked by R3 inbound ACL).*
    * Execute a ping from an Office PC to a Documents Room PC. *Expected Result: Success.*
    * Execute a ping from a Documents Room PC to a Lobby PC. *Expected Result: Destination Host Unreachable (Blocked by R0 inbound ACL).*
+
+![Network Topology 1](pingtests/pingtest1.png)
+![Network Topology 2](pingtests/pingtest2.png)
